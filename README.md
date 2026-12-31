@@ -2,8 +2,8 @@
 
 System developer in Gothenburg, Sweden.
 
-I build .NET systems for people who use them every day.
-My background is in backend development, technical decisions and team leadership.
+I build systems for people who use them every day.
+My background is in C# .NET, backend development, technical decisions and team leadership.
 
 ## Selected work
 
