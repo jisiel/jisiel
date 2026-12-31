@@ -1,12 +1,20 @@
-# Hi, I'm Jimmy
+# Jimmy Sirén Elwing
 
-I'm a system developer in Gothenburg, Sweden. At Liseberg, I build .NET systems for guests and staff. I have a background in backend development and have led teams making technical decisions and setting priorities.
+System developer in Gothenburg, Sweden.
 
-## Selected projects
+I build .NET systems for people who use them every day.
+My background is in backend development, technical decisions and team leadership.
 
-- [Hemma UI](https://github.com/jisiel/hemma-ui) — Accessible UI components in plain HTML, CSS and JavaScript for server-rendered apps.
-- [Personal website](https://github.com/jisiel/personal-website) — The source for my static, bilingual website, built with Eleventy.
+## Selected work
+
+**[Hemma UI](https://github.com/jisiel/hemma-ui)**  
+Accessible UI components for server-rendered applications, built with plain HTML, CSS and JavaScript.
+
+**[Personal website](https://github.com/jisiel/personal-website)**  
+A static, bilingual site built with Eleventy.
+
+---
 
 [Website](https://jimmy.sirenelwing.se) · [CV](https://jimmy.sirenelwing.se/en/cv/) · [LinkedIn](https://www.linkedin.com/in/jimmy-siren-elwing/)
 
-Outside software, I'm co-founder and editor-in-chief of [Correspondences](https://correspondencesjournal.com/).
+Co-founder and editor-in-chief of [Correspondences](https://correspondencesjournal.com/).
