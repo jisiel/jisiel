@@ -2,15 +2,18 @@
 
 System developer in Gothenburg, Sweden.
 
-My background is in C# .NET, backend development, technical decisions and team leadership.
+I build .NET systems and the tools around them. My background is in C#, backend development, technical decisions and team leadership. Right now I focus on how development teams can use AI in their daily work.
 
-## Selected work
+## Current projects
+
+**[jiskills](https://github.com/jisiel/jiskills)**  
+Skills for coding agents: plan, implement, verify, review and learn from mistakes. Works with GitHub Copilot, Claude Code and Grok Build.
 
 **[Hemma UI](https://github.com/jisiel/hemma-ui)**  
-Accessible UI components for server-rendered applications, built with plain HTML, CSS and JavaScript.
+Components in plain HTML, CSS and JavaScript for web apps that render their pages on the server, with ready-made templates for Flask and Django. [See the catalogue](https://hemma-ui.sirenelwing.se).
 
 **[Personal website](https://github.com/jisiel/personal-website)**  
-A static, bilingual site built with Eleventy.
+My static, bilingual site, built with Eleventy.
 
 ---
 
